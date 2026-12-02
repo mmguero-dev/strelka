@@ -1,0 +1,8 @@
+name: manager-publish
+on:
+  workflow_dispatch:
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "dispatch from malcolm-build"
